@@ -22,7 +22,7 @@ Before running this cluster, ensure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Gaurav890/kafka-cluster-communication
 cd Kafka-cluster
 ```
 
