@@ -1,0 +1,36 @@
+# Kafka data directories
+kafka-data-1/
+kafka-data-2/
+kafka-data-3/
+
+# Kafka installations
+kafka_1/
+kafka_2/
+kafka_3/
+kafka-cli/
+kafka_*.tgz
+
+# Kafka logs
+*.log
+logs/
+
+# Docker volumes
+*.sock
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Old setup files (if you want to exclude them)
+FINAL_INSTRUCTIONS.md
+SETUP_GUIDE.md
+kafka-cluster/
