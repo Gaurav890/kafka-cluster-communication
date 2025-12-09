@@ -136,17 +136,7 @@ docker logs kafka-broker-3
   - Broker 2: localhost:9093
   - Broker 3: localhost:9094
 
----
 
-## Advanced Commands
-
-See [DEMO_COMMANDS.md](DEMO_COMMANDS.md) for more commands including:
-- Creating/deleting topics
-- Viewing cluster status
-- Managing consumer groups
-- Reading broker logs
-
----
 
 ## Architecture
 
@@ -162,21 +152,6 @@ Messages sent to any broker are automatically replicated across all 3 brokers fo
 
 ---
 
-## What to Commit to Git
-
-Include these files:
-- ✅ `docker-compose.yml`
-- ✅ `README.md`
-- ✅ `DEMO_COMMANDS.md`
-- ✅ `.gitignore` (see below)
-
-**DO NOT commit:**
-- ❌ Kafka data directories
-- ❌ Log files
-- ❌ Downloaded Kafka binaries
-
----
-
 ## Notes
 
 - First run will download Docker images (~800MB)
@@ -185,7 +160,3 @@ Include these files:
 - Use `docker-compose down -v` to reset everything
 
 ---
-
-**Created by**: [Your Name]
-**Date**: December 2025
-**Kafka Version**: 4.1.1
